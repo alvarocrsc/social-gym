@@ -59,9 +59,9 @@ export const routing = defineRouting({
       es: "/disciplinas/booty-power",
       en: "/disciplines/booty-power",
     },
-    "/disciplinas/power-cycling": {
-      es: "/disciplinas/power-cycling",
-      en: "/disciplines/power-cycling",
+    "/disciplinas/spinning": {
+      es: "/disciplinas/spinning",
+      en: "/disciplines/spinning",
     },
     "/disciplinas/entrenamiento-funcional": {
       es: "/disciplinas/entrenamiento-funcional",

@@ -57,12 +57,12 @@ export const classTypes = [
     disciplineSlug: "core",
   },
   {
-    slug: "power-cycling",
-    code: "CICLO",
-    name: "Power Cycling",
+    slug: "spinning",
+    code: "SPIN",
+    name: "Spinning",
     tier: "dirigida",
-    durationMin: 45,
-    disciplineSlug: "power-cycling",
+    durationMin: 60,
+    disciplineSlug: "spinning",
   },
   {
     slug: "hiit",
@@ -112,5 +112,12 @@ export const classTypes = [
     tier: "contacto",
     durationMin: 90,
     disciplineSlug: "mma-grappling",
+  },
+  {
+    slug: "deportes-contacto",
+    code: "DC",
+    name: "Deportes de Contacto", // TODO: confirm — nombre truncado en el horario del club
+    tier: "contacto",
+    durationMin: 90,
   },
 ] satisfies ClassType[];

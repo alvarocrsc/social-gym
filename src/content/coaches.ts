@@ -36,7 +36,6 @@ export const coaches = [
       "athx",
       "entrenamiento-funcional",
       "booty-power",
-      "power-cycling",
       "core",
       "hiit",
     ],

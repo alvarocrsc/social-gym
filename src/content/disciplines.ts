@@ -754,10 +754,10 @@ export const disciplines = [
     seo: pageSeo["/disciplinas/booty-power"],
   },
   {
-    slug: "power-cycling",
-    enSlug: "power-cycling",
-    name: "Power Cycling",
-    code: "[PWC]",
+    slug: "spinning",
+    enSlug: "spinning",
+    name: "Spinning",
+    code: "[SPN]",
     order: 6,
     badge: "Clase dirigida", // TODO: confirm
     shortDescription:
@@ -766,40 +766,41 @@ export const disciplines = [
       "Ciclo indoor llevado al terreno de la fuerza. Bloques cortos donde se aprieta de verdad y recuperaciones medidas.",
     headline: { solid: "Potencia", outlined: "sobre la bici" },
     longDescription:
-      "Power Cycling es ciclo indoor a intensidad alta: bloques cortos de mucho esfuerzo, subidas sostenidas y recuperaciones medidas, con la resistencia siempre en tu mando.",
+      "Spinning es ciclo indoor a intensidad alta: bloques cortos de mucho esfuerzo, subidas sostenidas y recuperaciones medidas, con la resistencia siempre en tu mando.",
     paragraphs: [
       "La clase se organiza en bloques con un objetivo claro cada uno, marcados con la música. Se alterna trabajo sentado y de pie, con series donde se aprieta de verdad y recuperación activa entre ellas.",
       "Es cardio de alta intensidad sin impacto: la bici absorbe lo que las rodillas y los tobillos no tienen por qué aguantar, y aun así sales con las pulsaciones donde quieras ponerlas.",
-      "Antes de empezar te ajustamos el sillín y el manillar. No hace falta saber nada: la resistencia siempre la pones tú.",
+      "Las sesiones son virtuales y sin coach en sala: la clase te guía bloque a bloque y puedes entrar en cualquiera de los horarios de la semana. Ajusta el sillín a la altura de la cadera antes de empezar; la resistencia siempre la pones tú.",
     ],
     // TODO: confirm — duración y material redactados, no facilitados por el club.
     meta: [
-      { label: "Duración", value: "50 min" },
+      { label: "Duración", value: "60 min" },
       { label: "Objetivo", value: "Resistencia" },
       { label: "Material", value: "Bici indoor" },
       { label: "Nivel", value: "Todos" },
+      { label: "Formato", value: "Virtual" },
     ],
     forWho: "", // TODO: copy
     sessionLooksLike: [], // TODO: copy
     // TODO: confirm — reparto de minutos redactado, pendiente de validar con los coaches.
     session: [
       {
-        time: "00–08 min",
+        time: "00–10 min",
         title: "Ajuste y calentamiento",
         body: "Colocación en la bici y pedaleo progresivo hasta entrar en ritmo.",
       },
       {
-        time: "08–20 min",
+        time: "10–22 min",
         title: "Bloque base",
         body: "Cadencia sostenida a resistencia media para preparar el cuerpo para el trabajo duro.",
       },
       {
-        time: "20–42 min",
+        time: "22–50 min",
         title: "Bloques de intensidad",
         body: "Series de pie, subidas sostenidas y sprints cortos, con recuperación activa entre cada bloque.",
       },
       {
-        time: "42–50 min",
+        time: "50–60 min",
         title: "Vuelta a la calma",
         body: "Pedaleo suave y estiramiento de cuádriceps, isquios y gemelo fuera de la bici.",
       },
@@ -818,7 +819,7 @@ export const disciplines = [
     ],
     level: "todos", // TODO: confirm
     image: {
-      src: "/disciplinas/power-cycling.jpg",
+      src: "/disciplinas/spinning.jpg",
       alt: "",
       width: 1720,
       height: 1440,
@@ -826,10 +827,10 @@ export const disciplines = [
     // TODO: photography — los pies de foto son un borrador, el material no existe.
     gallery: [
       {
-        caption: "Sala de ciclo",
+        caption: "Sala de spinning",
         span: 2,
         image: {
-          src: "/disciplinas/power-cycling/01.jpg",
+          src: "/disciplinas/spinning/01.jpg",
           alt: "",
           width: 1120,
           height: 1080,
@@ -839,7 +840,7 @@ export const disciplines = [
         caption: "Bloque de intensidad",
         span: 3,
         image: {
-          src: "/disciplinas/power-cycling/02.jpg",
+          src: "/disciplinas/spinning/02.jpg",
           alt: "",
           width: 1120,
           height: 1080,
@@ -849,7 +850,7 @@ export const disciplines = [
         caption: "Ajuste de bici",
         span: 1,
         image: {
-          src: "/disciplinas/power-cycling/03.jpg",
+          src: "/disciplinas/spinning/03.jpg",
           alt: "",
           width: 1120,
           height: 1080,
@@ -859,7 +860,7 @@ export const disciplines = [
         caption: "Series de pie",
         span: 3,
         image: {
-          src: "/disciplinas/power-cycling/04.jpg",
+          src: "/disciplinas/spinning/04.jpg",
           alt: "",
           width: 1120,
           height: 1080,
@@ -869,7 +870,7 @@ export const disciplines = [
         caption: "Cadencia",
         span: 1,
         image: {
-          src: "/disciplinas/power-cycling/05.jpg",
+          src: "/disciplinas/spinning/05.jpg",
           alt: "",
           width: 1120,
           height: 1080,
@@ -879,16 +880,16 @@ export const disciplines = [
         caption: "Vuelta a la calma",
         span: 2,
         image: {
-          src: "/disciplinas/power-cycling/06.jpg",
+          src: "/disciplinas/spinning/06.jpg",
           alt: "",
           width: 1120,
           height: 1080,
         },
       },
     ],
-    coachSlugs: ["andrea"], // Confirmado 2026-09-08
+    coachSlugs: [], // Sesiones virtuales, sin coach — confirmado 2026-10-05
     faq: [], // TODO: copy
-    seo: pageSeo["/disciplinas/power-cycling"],
+    seo: pageSeo["/disciplinas/spinning"],
   },
   {
     slug: "entrenamiento-funcional",

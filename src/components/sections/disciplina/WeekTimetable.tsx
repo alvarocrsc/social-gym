@@ -8,6 +8,8 @@ import styles from "./Disciplina.module.css";
 export interface WeekTimetableRow {
   id: string;
   day: string;
+  /** Same day as the row above, so the name is only announced, not shown. */
+  continued: boolean;
   time: string;
   coach: { name: string; image?: ImageAsset } | undefined;
   /** Bar position inside the ruler window, as fractions of it. */
@@ -88,7 +90,11 @@ export function WeekTimetable({
             }
           >
             <th className={styles.dayCell} scope="row">
-              {row.day}
+              {row.continued ? (
+                <span className="sr-only">{row.day}</span>
+              ) : (
+                row.day
+              )}
             </th>
             <td className={styles.timeCell}>{row.time}</td>
             {showCoach ? (

@@ -1082,6 +1082,16 @@
   margin-bottom: 0;
 }
 
+.weekendDays {
+  display: grid;
+  gap: var(--space-block);
+}
+
+.weekendDay {
+  display: grid;
+  gap: 8px;
+}
+
 .weekendTimeRow {
   display: flex;
   flex-wrap: wrap;

@@ -15,7 +15,7 @@ export const pageSeo = {
   "/": {
     title: "Gimnasio en Calahorra, La Rioja · 365 días | Social Gym",
     description:
-      "Gimnasio y centro oficial Hyrox en Calahorra, La Rioja, abierto los 365 días. Boxeo, jiu-jitsu, pilates, power cycling y más en una sola cuota. Sin egos.",
+      "Gimnasio y centro oficial Hyrox en Calahorra, La Rioja, abierto los 365 días. Boxeo, jiu-jitsu, pilates, spinning y más en una sola cuota. Sin egos.",
     path: "/",
     primaryKeyword: "gimnasio calahorra",
     secondaryKeywords: [
@@ -38,7 +38,7 @@ export const pageSeo = {
   "/disciplinas": {
     title: "Clases dirigidas en Calahorra | Social Gym Calahorra",
     description:
-      "Doce clases dirigidas en un mismo centro de Calahorra: Hyrox, ATHX, boxeo, jiu-jitsu, ciclo, pilates, core y fuerza. Elige la tuya y empieza hoy mismo.",
+      "Doce clases dirigidas en un mismo centro de Calahorra: Hyrox, ATHX, boxeo, jiu-jitsu, spinning, pilates, core y fuerza. Elige la tuya y empieza hoy mismo.",
     path: "/disciplinas",
     primaryKeyword: "clases dirigidas calahorra",
     secondaryKeywords: ["actividades gimnasio calahorra"],
@@ -87,13 +87,16 @@ export const pageSeo = {
     primaryKeyword: "booty power calahorra",
     secondaryKeywords: ["clases de gluteo calahorra"],
   },
-  "/disciplinas/power-cycling": {
-    title: "Power Cycling en Calahorra · Ciclo indoor | Social Gym",
+  "/disciplinas/spinning": {
+    title: "Clases de spinning en Calahorra · Ciclo indoor | Social Gym",
     description:
-      "Clases de Power Cycling en Calahorra: ciclo indoor por bloques de alta intensidad y sin impacto para rodillas ni tobillos. Tú decides la resistencia.",
-    path: "/disciplinas/power-cycling",
-    primaryKeyword: "power cycling calahorra",
-    secondaryKeywords: ["ciclo indoor la rioja"],
+      "Clases de spinning en Calahorra: ciclo indoor por bloques de alta intensidad y sin impacto para rodillas ni tobillos. Tú decides la resistencia.",
+    path: "/disciplinas/spinning",
+    primaryKeyword: "spinning calahorra",
+    secondaryKeywords: [
+      "clases de spinning calahorra",
+      "ciclo indoor la rioja",
+    ],
   },
   "/disciplinas/entrenamiento-funcional": {
     title: "Entrenamiento funcional en Calahorra | Social Gym Calahorra",

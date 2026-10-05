@@ -36,13 +36,17 @@ function coachFor(slug: string | undefined) {
   return coaches.find((coach) => coach.slug === slug);
 }
 
-/** The hour every session but the odd one out starts at. */
+/**
+ * The hour most sessions start at, when one does. A week with several equally
+ * common hours has no odd one out, so nothing gets flagged.
+ */
 function modalStart(slots: ClassSlot[]): string | undefined {
   const tally = new Map<string, number>();
   slots.forEach((slot) => {
     tally.set(slot.start, (tally.get(slot.start) ?? 0) + 1);
   });
-  return [...tally.entries()].sort((a, b) => b[1] - a[1])[0]?.[0];
+  const [top] = [...tally.entries()].sort((a, b) => b[1] - a[1]);
+  return top !== undefined && top[1] * 2 > slots.length ? top[0] : undefined;
 }
 
 export async function DisciplinaSchedule({
@@ -65,10 +69,15 @@ export async function DisciplinaSchedule({
           ?.durationMin ??
         60,
     }))
-    .sort((a, b) => DAY_ORDER.indexOf(a.day) - DAY_ORDER.indexOf(b.day));
+    .sort(
+      (a, b) =>
+        DAY_ORDER.indexOf(a.day) - DAY_ORDER.indexOf(b.day) ||
+        toHours(a.start) - toHours(b.start),
+    );
 
   const week = slots.filter((slot) => WEEKDAYS.includes(slot.day));
   const weekend = slots.filter((slot) => !WEEKDAYS.includes(slot.day));
+  const weekendDays = [...new Set(weekend.map((slot) => slot.day))];
 
   if (slots.length === 0) {
     return (
@@ -104,16 +113,17 @@ export async function DisciplinaSchedule({
     weekend.length === 1 ? coachFor(weekend[0]?.coachSlug) : undefined;
 
   const usual = modalStart(week);
-  const rows: WeekTimetableRow[] = week.map((slot) => {
+  const rows: WeekTimetableRow[] = week.map((slot, i) => {
     const start = toHours(slot.start);
     return {
-      id: slot.day,
+      id: `${slot.day}-${slot.start}`,
       day: t(slot.day),
+      continued: week[i - 1]?.day === slot.day,
       time: `${slot.start}–${toClock(start + slot.durationMin / 60)}`,
       coach: coachFor(slot.coachSlug),
       offset: (start - windowStart) / span,
       width: slot.durationMin / 60 / span,
-      outlier: slot.start !== usual,
+      outlier: usual !== undefined && slot.start !== usual,
     };
   });
 
@@ -153,31 +163,43 @@ export async function DisciplinaSchedule({
               ) : null}
             </div>
 
-            {weekend.map((slot) => {
-              const end = toClock(toHours(slot.start) + slot.durationMin / 60);
-              const coach = coachFor(slot.coachSlug);
-              return (
-                <div key={slot.day}>
-                  <p className={styles.panelTitle}>{t(slot.day)}</p>
-                  <div className={styles.weekendTimeRow}>
-                    <p className={styles.weekendTime}>
-                      {slot.start}
-                      <span className={styles.weekendTimeEnd}>{`–${end}`}</span>
-                    </p>
-                    <span className={styles.pillStatic}>
-                      {`${String(slot.durationMin)} min`}
-                    </span>
-                  </div>
-                  {soloCoach === undefined && coach !== undefined ? (
-                    <CoachTag
-                      name={coach.name}
-                      image={coach.image}
-                      role={coach.role}
-                    />
-                  ) : null}
+            <div className={styles.weekendDays}>
+              {weekendDays.map((day) => (
+                <div key={day} className={styles.weekendDay}>
+                  <p className={styles.panelTitle}>{t(day)}</p>
+                  {weekend
+                    .filter((slot) => slot.day === day)
+                    .map((slot) => {
+                      const end = toClock(
+                        toHours(slot.start) + slot.durationMin / 60,
+                      );
+                      const coach = coachFor(slot.coachSlug);
+                      return (
+                        <div key={slot.start}>
+                          <div className={styles.weekendTimeRow}>
+                            <p className={styles.weekendTime}>
+                              {slot.start}
+                              <span className={styles.weekendTimeEnd}>
+                                {`–${end}`}
+                              </span>
+                            </p>
+                            <span className={styles.pillStatic}>
+                              {`${String(slot.durationMin)} min`}
+                            </span>
+                          </div>
+                          {soloCoach === undefined && coach !== undefined ? (
+                            <CoachTag
+                              name={coach.name}
+                              image={coach.image}
+                              role={coach.role}
+                            />
+                          ) : null}
+                        </div>
+                      );
+                    })}
                 </div>
-              );
-            })}
+              ))}
+            </div>
 
             <div className={styles.panelRow}>
               <span className={styles.pillStatic}>
