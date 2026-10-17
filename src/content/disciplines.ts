@@ -770,7 +770,7 @@ export const disciplines = [
     paragraphs: [
       "La clase se organiza en bloques con un objetivo claro cada uno, marcados con la música. Se alterna trabajo sentado y de pie, con series donde se aprieta de verdad y recuperación activa entre ellas.",
       "Es cardio de alta intensidad sin impacto: la bici absorbe lo que las rodillas y los tobillos no tienen por qué aguantar, y aun así sales con las pulsaciones donde quieras ponerlas.",
-      "Las sesiones son virtuales y sin coach en sala: la clase te guía bloque a bloque y puedes entrar en cualquiera de los horarios de la semana. Ajusta el sillín a la altura de la cadera antes de empezar; la resistencia siempre la pones tú.",
+      "Las sesiones son virtuales y sin coach en sala: una clase guiada grabada se muestra en pantalla y te marca cada bloque, así que puedes entrar en cualquiera de los horarios de la semana. Ajusta el sillín a la altura de la cadera antes de empezar; la resistencia siempre la pones tú.",
     ],
     // TODO: confirm — duración y material redactados, no facilitados por el club.
     meta: [
