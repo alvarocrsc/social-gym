@@ -1,7 +1,7 @@
 import type { ClassSlot } from "@/types/content";
 
 /**
- * Weekly class timetable, transcribed from the club's own schedule 2026-10-17.
+ * Weekly class timetable, transcribed from the club's own schedule 2026-11-20.
  *
  * One dataset for both `/horarios` and every discipline page, so the two can
  * never disagree. A visibly stale timetable is worse than no timetable (§6.5):
@@ -23,7 +23,7 @@ export const classSchedule = [
     classSlug: "funcional",
     coachSlug: "adrian-buda",
   },
-  { day: "Mo", start: "18:00", classSlug: "cross-combat", coachSlug: "wilson" },
+  { day: "Mo", start: "18:00", classSlug: "bjj", coachSlug: "wilson" },
   { day: "Mo", start: "18:00", classSlug: "funcional", coachSlug: "andrea" },
   { day: "Mo", start: "18:00", classSlug: "spinning" },
   { day: "Mo", start: "19:00", classSlug: "athx", coachSlug: "adrian-buda" },
@@ -41,21 +41,14 @@ export const classSchedule = [
     coachSlug: "adrian-buda",
   },
   { day: "Tu", start: "07:00", classSlug: "spinning" },
-  { day: "Tu", start: "10:30", classSlug: "cross-combat", coachSlug: "wilson" },
   { day: "Tu", start: "18:00", classSlug: "funcional", coachSlug: "andrea" },
   { day: "Tu", start: "18:00", classSlug: "spinning" },
-  { day: "Tu", start: "19:00", classSlug: "bjj", coachSlug: "wilson" },
   { day: "Tu", start: "19:00", classSlug: "hyrox", coachSlug: "andrea" },
   { day: "Tu", start: "19:00", classSlug: "spinning" },
 
   // Miércoles
   { day: "We", start: "09:00", classSlug: "spinning" },
-  {
-    day: "We",
-    start: "18:00",
-    classSlug: "mma-grappling",
-    coachSlug: "wilson",
-  },
+  { day: "We", start: "18:00", classSlug: "bjj", coachSlug: "wilson" },
   { day: "We", start: "18:00", classSlug: "hyrox", coachSlug: "andrea" },
   { day: "We", start: "18:00", classSlug: "spinning" },
   { day: "We", start: "19:00", classSlug: "athx", coachSlug: "adrian-buda" },
@@ -73,10 +66,8 @@ export const classSchedule = [
   },
   { day: "Th", start: "07:00", classSlug: "spinning" },
   { day: "Th", start: "09:00", classSlug: "spinning" },
-  { day: "Th", start: "10:30", classSlug: "cross-combat", coachSlug: "wilson" },
   { day: "Th", start: "18:00", classSlug: "funcional", coachSlug: "andrea" },
   { day: "Th", start: "18:00", classSlug: "spinning" },
-  { day: "Th", start: "19:00", classSlug: "bjj", coachSlug: "wilson" },
   { day: "Th", start: "19:00", classSlug: "hyrox", coachSlug: "andrea" },
   { day: "Th", start: "19:00", classSlug: "spinning" },
 
@@ -90,12 +81,6 @@ export const classSchedule = [
     coachSlug: "adrian-buda",
   },
   { day: "Fr", start: "17:00", classSlug: "funcional", coachSlug: "andrea" },
-  {
-    day: "Fr",
-    start: "18:00",
-    classSlug: "mma-grappling",
-    coachSlug: "wilson",
-  },
   { day: "Fr", start: "18:00", classSlug: "hyrox", coachSlug: "andrea" },
   { day: "Fr", start: "18:00", classSlug: "spinning" },
   { day: "Fr", start: "19:00", classSlug: "athx", coachSlug: "adrian-buda" },
@@ -122,4 +107,4 @@ export const classSchedule = [
  * ISO date of the last timetable review. Rendered on /horarios so visitors can
  * see how current it is. Update it whenever `classSchedule` changes.
  */
-export const classScheduleLastUpdated = "2026-10-17";
+export const classScheduleLastUpdated = "2026-11-20";

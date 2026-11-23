@@ -75,17 +75,9 @@ export const routing = defineRouting({
       es: "/disciplinas/hiit",
       en: "/disciplines/hiit",
     },
-    "/disciplinas/cross-combat": {
-      es: "/disciplinas/cross-combat",
-      en: "/disciplines/cross-combat",
-    },
     "/disciplinas/bjj": {
       es: "/disciplinas/bjj",
       en: "/disciplines/brazilian-jiu-jitsu",
-    },
-    "/disciplinas/mma-grappling": {
-      es: "/disciplinas/mma-grappling",
-      en: "/disciplines/mma-grappling",
     },
     "/horarios": { es: "/horarios", en: "/schedule" },
     "/contacto": { es: "/contacto", en: "/contact" },

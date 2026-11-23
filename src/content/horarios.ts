@@ -49,7 +49,7 @@ export const horarios = {
     },
     {
       range: "10:00 – 17:00",
-      note: "Fuerza y Cross Combat a media mañana",
+      note: "Funcional a media mañana",
       bars: [55, 40, 30],
       peak: false,
     },

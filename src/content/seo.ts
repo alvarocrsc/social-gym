@@ -38,7 +38,7 @@ export const pageSeo = {
   "/disciplinas": {
     title: "Clases dirigidas en Calahorra | Social Gym Calahorra",
     description:
-      "Doce clases dirigidas en un mismo centro de Calahorra: Hyrox, ATHX, boxeo, jiu-jitsu, spinning, pilates, core y fuerza. Elige la tuya y empieza hoy mismo.",
+      "Diez clases dirigidas en un mismo centro de Calahorra: Hyrox, ATHX, boxeo, jiu-jitsu, spinning, pilates, core y fuerza. Elige la tuya y empieza hoy mismo.",
     path: "/disciplinas",
     primaryKeyword: "clases dirigidas calahorra",
     secondaryKeywords: ["actividades gimnasio calahorra"],
@@ -122,14 +122,6 @@ export const pageSeo = {
     primaryKeyword: "hiit calahorra",
     secondaryKeywords: ["entrenamiento interválico calahorra"],
   },
-  "/disciplinas/cross-combat": {
-    title: "Cross Combat en Calahorra · Golpeo | Social Gym Calahorra",
-    description:
-      "Cross Combat en Calahorra: golpeo, desplazamiento y acondicionamiento en el mismo circuito. El físico de un deportista de combate, y sin contacto.",
-    path: "/disciplinas/cross-combat",
-    primaryKeyword: "cross combat calahorra",
-    secondaryKeywords: ["clases de combate calahorra"],
-  },
   "/disciplinas/bjj": {
     title: "Brazilian Jiu-Jitsu en Calahorra | Social Gym Calahorra",
     description:
@@ -137,14 +129,6 @@ export const pageSeo = {
     path: "/disciplinas/bjj",
     primaryKeyword: "jiu jitsu calahorra",
     secondaryKeywords: ["brazilian jiu jitsu la rioja"],
-  },
-  "/disciplinas/mma-grappling": {
-    title: "MMA y grappling en Calahorra | Social Gym Calahorra",
-    description:
-      "Clases de MMA y grappling en Calahorra: golpeo de pie, derribo y control en el suelo. Noventa minutos con sparring opcional y a intensidad pactada.",
-    path: "/disciplinas/mma-grappling",
-    primaryKeyword: "mma calahorra",
-    secondaryKeywords: ["grappling calahorra"],
   },
   "/horarios": {
     title: "Horarios de clases y gimnasio | Social Gym Calahorra",

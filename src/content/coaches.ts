@@ -46,7 +46,7 @@ export const coaches = [
     role: "", // TODO: confirm — título exacto
     bio: "", // TODO: copy
     image: { src: "/coaches/wilson.jpg", alt: "", width: 800, height: 800 }, // TODO: confirm — foto y consentimiento
-    disciplineSlugs: ["cross-combat", "bjj", "mma-grappling"],
+    disciplineSlugs: ["bjj"],
   },
   {
     slug: "simon",

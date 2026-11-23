@@ -90,28 +90,12 @@ export const classTypes = [
     disciplineSlug: "boxeo",
   },
   {
-    slug: "cross-combat",
-    code: "CC",
-    name: "Cross Combat",
-    tier: "contacto",
-    durationMin: 60,
-    disciplineSlug: "cross-combat",
-  },
-  {
     slug: "bjj",
     code: "BJJ",
     name: "Brazilian Jiu-Jitsu",
     tier: "contacto",
     durationMin: 90,
     disciplineSlug: "bjj",
-  },
-  {
-    slug: "mma-grappling",
-    code: "MMA",
-    name: "MMA / Grappling",
-    tier: "contacto",
-    durationMin: 90,
-    disciplineSlug: "mma-grappling",
   },
   {
     slug: "deportes-contacto",
